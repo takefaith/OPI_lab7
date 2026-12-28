@@ -7,3 +7,4 @@
 - **Курс:** 1
 
 *Изучаю Git и GitHub.*
+Edited from local Git.
